@@ -29,7 +29,7 @@ Example in JSON:
           "extra": {
             "icl/trial-number": 1
           }
-        }
+        },
         {
           "tags": ["icl/stimuli", "icl/face/happy"],
           "range": [4.5450, 6.9034]
