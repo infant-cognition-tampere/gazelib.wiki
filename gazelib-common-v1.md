@@ -1,31 +1,58 @@
-This data structure stores a time series of eye-tracker data. It is designed to be a format to where data from all eye trackers can be normalised. Therefore for example, due to possible single-eye installations and overall simplicity, the x and y coordinates represents the most probable target of attention, not individual eyes.
+This data structure stores time series, environment constants, and events. To ensure compatibility with tools, there is a list of field names to pick from, each with strictly defined semantics. It is designed to be an extendable format. It can for example be used as format where to data from all eye trackers can be normalised.
 
 ## Example in JSON 
 
     {
       "format_id": "gazelib/common/v1/",
-      "tracked_display_size": {
-        "physical_mm": {
-          "width": 400.0,
-          "height": 300.0
+      "semantics": "gazelib",
+      "environment": {
+        "gaze/tracked_display_size": {
+          "physical_mm": {
+            "width": 400.0,
+            "height": 300.0
+          },
+          "resolution_px": {
+            "width": 1280,
+            "height": 1024
+          }
         },
-        "resolution_px": {
-          "width": 1280,
-          "height": 1024
-        }
       },
       "global_posix_timestamp": 1452616692.123456,
-      "gaze": {
-        "elapsed_seconds": [0.002, 0.004, 0.006, ...],   // or "time_relative" ?
-        "x_relative": [0.234, 0.245, 0.255, ...],
-        "y_relative": [0.504, 0.4456, 0.53, ...],
-        "pupil_mm": [2.45, 2.65, 2.46, ...],
-        "confidence": [0.5, 1.0, 1.0, ...]
+      "timelines": {
+        "eyetracker": [0.002, 0.004, 0.006, ...],
+        "eeg": [0.0001, 0.00015, 0.0002, ...],
+        "ecg": [0.01, 0.02, 0.03, ...]
+      },
+      "series": {
+        "gaze/left_eye_pupil_mm": {
+          "timeline": "eyetracker",
+          "values": [2.45, 2.65, 2.46, ...],
+          "confidence": [0.5, 1.0, 1.0, ...],
+        },
+        "gaze/right_eye_pupil_mm": {
+          "timeline": "eyetracker",
+          ...
+        },
+        "gaze/left_eye_x_relative": {
+          "timeline": "eyetracker",
+          "values": [0.234, 0.245, 0.255, ...],
+          "confidence": [0.8, 1.0, 0.5, ...]
+        },
+        "gaze/left_eye_y_relative": {
+          "timeline": "eyetracker",
+          "values": [0.504, 0.4456, 0.53, ...],
+          ...
+        },
+        "ecg/voltage": {
+          "timeline": "ecg",
+          "values": [],
+          "confidence": ...
+        }
       },
       "events": [
         {
           "tags": ["icl/trial"],
-          "range": [0.0, 11.0]  // in seconds relative to the global timestamp
+          "range": [0.0, 11.0],  // in seconds relative to the global timestamp
           "extra": {
             "icl/trial-number": 1
           }
@@ -36,6 +63,8 @@ This data structure stores a time series of eye-tracker data. It is designed to 
         }
       ]
     }
+
+    
 
 ## Specification
 
