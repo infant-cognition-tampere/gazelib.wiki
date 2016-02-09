@@ -76,7 +76,7 @@ Requirements for any function that modifies gazelib/common formatted data:
 - Document clearly which names are added/removed/modified
 
 
-## Specification
+## Specification (outdated)
 
 ### format_id
 
