@@ -66,11 +66,14 @@ This data structure stores time series, environment constants, and events. To en
 
 ## Computing with gazelib/common/v\*
 
-In addition to being a container format, tools that use the format can compute with it and analyse it.
+In addition to being a storage format, tools can compute with it.
 
 Requirements for any function that takes in gazelib/common formatted data:
 - Document clearly which series names, environment value names, and/or event tag names the function expects to find.
 - Throw an error if one or more of the required names are missing, and provide them as a list in the error object.
+
+Requirements for any function that modifies gazelib/common formatted data:
+- Document clearly which names are added/removed/modified
 
 
 ## Specification
