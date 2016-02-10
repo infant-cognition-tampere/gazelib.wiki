@@ -17,7 +17,7 @@ This data structure stores time series, environment constants, and events. To en
           }
         },
       },
-      "global_posix_timestamp": 1452616692.123456,
+      "global_posix_time": 1452616692.123456,
       "timelines": {
         "eyetracker": [0.002, 0.004, 0.006, ...],
         "eeg": [0.0001, 0.00015, 0.0002, ...],
