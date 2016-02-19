@@ -3,8 +3,7 @@ This data structure stores time series, environment constants, and events. To en
 ## Example in JSON 
 
     {
-      "format_id": "gazelib/common/v1/",
-      "semantics": "gazelib",
+      "schema": "gazelib/common/v1/",
       "environment": {
         "gaze/tracked_display_size": {
           "physical_mm": {
