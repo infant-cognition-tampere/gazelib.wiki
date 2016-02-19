@@ -83,6 +83,8 @@ A string that identifies the used format. It is recommended to use an [URL](http
 
 ### streams
 
+Requirement stream value list must have equal size to the timeline. Otherwise slicing the data becomes complicated.
+
 Named "streams" over "series" because ambiguous plural of the latter.
 
 ### tracked_display_size
