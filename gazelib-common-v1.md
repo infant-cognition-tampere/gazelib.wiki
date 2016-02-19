@@ -3,7 +3,7 @@ This data structure stores numeric data streams, environment constants, and even
 ## Example in JSON 
 
     {
-      "schema": "gazelib/common/v1/",
+      "schema": "gazelib/common/v1",
       "environment": {
         "gaze/tracked_display_size": {
           "physical_mm": {
