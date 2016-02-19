@@ -140,3 +140,7 @@ Having confidence values can be used to increase robustness. For many algorithms
 ### events
 
 A list of event objects. The events annotate subsequences of the sample points.
+
+#### range
+
+Living time of the event. [start_time, end_time], inclusive range because continuous values.
