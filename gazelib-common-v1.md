@@ -1,4 +1,4 @@
-This data structure stores time series, environment constants, and events. To ensure compatibility with tools, there is a list of field names to pick from, each with strictly defined semantics. It is designed to be an extendable format. It can for example be used as format where to data from all eye trackers can be normalised.
+This data structure stores numeric data streams, environment constants, and events. To ensure compatibility with tools, there is a list of field names to pick from, each with strictly defined semantics. It is designed to be an extendable format. It can for example be used as format where to data from all eye trackers can be normalised.
 
 ## Example in JSON 
 
@@ -22,7 +22,7 @@ This data structure stores time series, environment constants, and events. To en
         "eeg": [0.0001, 0.00015, 0.0002, ...],
         "ecg": [0.01, 0.02, 0.03, ...]
       },
-      "series": {
+      "streams": {
         "gaze/left_eye_pupil_mm": {
           "timeline": "eyetracker",
           "values": [2.45, 2.65, 2.46, ...],
@@ -68,7 +68,7 @@ This data structure stores time series, environment constants, and events. To en
 In addition to being a storage format, tools can compute with it.
 
 Requirements for any function that takes in gazelib/common formatted data:
-- Document clearly which series names, environment value names, and/or event tag names the function expects to find.
+- Document clearly which stream names, environment value names, and/or event tag names the function expects to find.
 - Throw an error if one or more of the required names are missing, and provide them as a list in the error object.
 
 Requirements for any function that modifies gazelib/common formatted data:
@@ -77,9 +77,13 @@ Requirements for any function that modifies gazelib/common formatted data:
 
 ## Specification (outdated)
 
-### format_id
+### schema
 
 A string that identifies the used format. It is recommended to use an [URL](https://www.ietf.org/rfc/rfc1738.txt) i.e. a web address for uniqueness and semantic web compliancy although any UTF-8 string is allowed.
+
+### streams
+
+Named "streams" over "series" because ambiguous plural of the latter.
 
 ### tracked_display_size
 
