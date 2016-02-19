@@ -143,4 +143,4 @@ A list of event objects. The events annotate subsequences of the sample points.
 
 #### range
 
-Living time of the event. [start_time, end_time], inclusive range because continuous values.
+Living time of the event. [start_time, end_time], inclusive-exclusive range because it is pythonic and also handy when joining.
