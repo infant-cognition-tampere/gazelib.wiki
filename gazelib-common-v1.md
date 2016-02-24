@@ -74,8 +74,7 @@ Requirements for any function that takes in gazelib/common formatted data:
 Requirements for any function that modifies gazelib/common formatted data:
 - Document clearly which names are added/removed/modified
 
-
-## Specification (outdated)
+## Specification
 
 ### schema
 
@@ -86,6 +85,15 @@ A string that identifies the used format. It is recommended to use an [URL](http
 Requirement stream value list must have equal size to the timeline. Otherwise slicing the data becomes complicated.
 
 Named "streams" over "series" because ambiguous plural of the latter.
+
+### events
+
+Order of events in the list does not carry any meaning.
+
+
+## Specification (outdated)
+
+
 
 ### tracked_display_size
 
