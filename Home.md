@@ -1,4 +1,12 @@
 Welcome to the gazelib wiki!
 
-Gaze format specifications:
-* gazelib/common/v1/
+API docs:
+* gazelib.containers
+  * gazelib.containers.CommonV1
+* gazelib.io
+* gazelib.settings
+* gazelib.validation
+* gazelib.version
+
+Container specifications:
+* gazelib/common/v1
