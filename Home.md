@@ -1,12 +1,11 @@
-Welcome to the gazelib wiki!
+This wiki is targeted for developers and design.
 
-API docs:
-* gazelib.containers
-  * gazelib.containers.CommonV1
-* gazelib.io
-* gazelib.settings
-* gazelib.validation
-* gazelib.version
+For API docs, look under docs/.
 
 Container specifications:
-* gazelib/common/v1
+* [gazelib/common/v1](https://github.com/infant-cognition-tampere/gazelib/wiki/gazelib-common-v1)
+
+List of keywords and their semantic:
+* environment
+* streams
+* event tags
