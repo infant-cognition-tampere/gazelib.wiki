@@ -1,6 +1,6 @@
 ## gazelib/gaze/tracked_display_size
 
-Links relative display coordinates to the dimensions of the physical world.
+Links [relative display coordinates](Relative-Display-Coordinates) to the dimensions of the physical world.
 
 Example:
 
