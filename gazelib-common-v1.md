@@ -88,8 +88,21 @@ Named "streams" over "series" because the ambiguous plural of the latter.
 
 ### events
 
+A list of event objects. The events annotate subsequences of the sample points.
+
 Order of events in the list must match the ascending order of the starting times of their ranges.
 
+#### events:tags
+
+The types of the event, as list of strings.
+
+#### events:range
+
+Living time of the event, declared as a list [start_time, end_time].
+
+#### events:extra
+
+An optional dictionary of extra information about the event.
 ### global_posix_timestamp
 
 A large decimal number. Seconds since [UNIX epoch](https://en.wikipedia.org/wiki/Unix_time). Enables to connect the relative elapsed times to the global timeframe.
@@ -105,15 +118,3 @@ Sampling times. A collection of named lists of signed decimal numbers. Each numb
 A list of unsigned decimal numbers inclusively between 0.0 and 1.0. Each number represents the reliability of the corresponding sample point. A sample point with confidence of 0.0 should not be trusted at all, where value 1.0 can be trusted perfectly.
 
 Having confidence values can be used to increase robustness. For many algorithms, such as weighted K-means clustering, the confidence can be directly used as a weight vector.
-
-### events
-
-A list of event objects. The events annotate subsequences of the sample points.
-
-#### events:tags
-
-The types of the event, as list ...TODO
-
-#### events:range
-
-Living time of the event, declared as a list [start_time, end_time].
