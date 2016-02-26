@@ -22,12 +22,9 @@ Example event:
 
     {
       "tags": ["icl/stimulus", "icl/stimulus/image/face/happy"],
-      "range": [10.403, 21.409],
-      "extra": {
-        "icl/trial/sequence_number": 2
-      }
+      "range": [12.993, 15.001]
     }
 
 ### stimulus/image/face/happy
 
-An happy face.
+An image stimulus of a happy face.
