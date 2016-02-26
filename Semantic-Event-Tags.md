@@ -18,6 +18,16 @@ Example event:
 
 A stimulus is presented during this event. The other tags often include a type of the stimulus. 
 
+Example event:
+
+    {
+      "tags": ["icl/stimulus", "icl/stimulus/image/face/happy"],
+      "range": [10.403, 21.409],
+      "extra": {
+        "icl/trial/sequence_number": 2
+      }
+    }
+
 ### stimulus/image/face/happy
 
 An happy face.
