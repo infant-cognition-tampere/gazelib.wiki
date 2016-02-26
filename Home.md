@@ -9,3 +9,6 @@ List of semantic keywords:
 * [environment](https://github.com/infant-cognition-tampere/gazelib/wiki/Semantic-Environment-Keywords)
 * streams
 * event tags
+
+Concepts:
+* relative display coordinates
