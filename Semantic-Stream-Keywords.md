@@ -18,16 +18,16 @@ Right pupil diameter in millimetres.
 
 ### left_eye_x_relative
 
-Horizontal relative gaze position of left eye.
+Horizontal [relative gaze position](Relative-Display-Coordinates) of left eye.
 
 ### right_eye_x_relative
 
-Horizontal relative gaze position of right eye.
+Horizontal [relative gaze position](Relative-Display-Coordinates) of right eye.
 
 ### left_eye_y_relative
 
-Vertical relative gaze position of left eye.
+Vertical [relative gaze position](Relative-Display-Coordinates) of left eye.
 
 ### right_eye_y_relative
 
-Vertical relative gaze position of right eye.
+Vertical [relative gaze position](Relative-Display-Coordinates) of right eye.
