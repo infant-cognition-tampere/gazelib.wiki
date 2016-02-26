@@ -3,12 +3,12 @@ This wiki is targeted for developers and design.
 For API docs, look under docs/.
 
 Container specifications:
-* [gazelib/common/v1](https://github.com/infant-cognition-tampere/gazelib/wiki/gazelib-common-v1)
+* [gazelib-common-v1)
 
 List of semantic keywords for:
-* [environment](https://github.com/infant-cognition-tampere/gazelib/wiki/Semantic-Environment-Keywords)
-* [streams](https://github.com/infant-cognition-tampere/gazelib/wiki/Semantic-Stream-Keywords)
-* event tags
+* [environment](Semantic-Environment-Keywords)
+* [streams](Semantic-Stream-Keywords)
+* [event tags](Semantic-Event-Tags)
 
 Concepts:
-* relative display coordinates
+* [relative display coordinates](Relative-Display-Coordinates)
