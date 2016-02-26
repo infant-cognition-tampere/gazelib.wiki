@@ -1,0 +1,24 @@
+## gazelib/gaze/tracked_display_size
+
+Links relative display coordinates to the dimensions of the physical world.
+
+Example:
+
+    "gazelib/gaze/tracked_display_size": {
+      "physical_mm": {
+        "width": 400.0,
+        "height": 300.0
+      },
+      "resolution_px": {
+        "width": 1280,
+        "height": 1024
+      }
+    }
+
+## gazelib/gaze/head_identity
+
+An identifier string of the subject. In a lab setting, usually equal participant number.
+
+Example:
+
+    "gazelib/gaze/head_identity": "123b2"
