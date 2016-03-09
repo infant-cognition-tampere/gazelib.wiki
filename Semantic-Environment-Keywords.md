@@ -1,3 +1,14 @@
+Ordered alphabetically
+
+## gazelib/gaze/head_id
+
+An identifier string of a living being. In a lab setting, usually equal to participant number.
+
+Example:
+
+    "gazelib/gaze/head_id": "123b2"
+
+
 ## gazelib/gaze/tracked_display_size
 
 Links [relative display coordinates](Relative-Display-Coordinates) to the dimensions of the physical world.
@@ -15,13 +26,14 @@ Example:
       }
     }
 
-## gazelib/gaze/head_id
+## gazelib/general/source_files
 
-An identifier string of a living being. In a lab setting, usually equal to participant number.
+A list of file path strings. If the data was converted from other data files, it might be important to know which they were later on.
 
 Example:
 
-    "gazelib/gaze/head_id": "123b2"
+    "gazelib/general/source_files": ['measurements_123.csv', 'configuration_123.json']
+
 
 ## icl/gaze/trial_configuration_id
 
