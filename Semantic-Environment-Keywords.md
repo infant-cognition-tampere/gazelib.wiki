@@ -37,7 +37,7 @@ Example:
 
 ## icl/gaze/tracker_successfully_calibrated
 
-Boolean value. True = tracker was successfully calibrated, False = last good calibration was used.
+Boolean value. True = tracker was successfully calibrated, False = calibration failed and last known good calibration was used to collect the data.
 
 ## icl/gaze/trial_configuration_id
 
