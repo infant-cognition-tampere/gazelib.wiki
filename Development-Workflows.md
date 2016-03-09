@@ -1,4 +1,4 @@
-Here we have a collection of gazelib development conventions and workflows
+Here we have a collection of gazelib development conventions and workflows. If the convention changes, please update to avoid conflicts.
 
 ## Use Git
 
