@@ -1,5 +1,9 @@
 Ordered alphabetically
 
+## gazelib/gaze/eyetracker_manufacturer
+
+A string of the eyetracker device manufacturer. For example "Tobii", "EyeTech".
+
 ## gazelib/gaze/head_id
 
 An identifier string of a living being. In a lab setting, usually equal to participant number.
