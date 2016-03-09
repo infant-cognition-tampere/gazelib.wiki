@@ -25,4 +25,4 @@ Example:
 
 ## icl/gaze/trial_configuration_id
 
-An identifier for trial setup. For example 'SRT1'.
+An identifier for trial setup. For example "SRT1".
