@@ -21,7 +21,7 @@ An identifier string of a living being. In a lab setting, usually equal to parti
 
 Example:
 
-    "gazelib/gaze/head_identity": "123b2"
+    "gazelib/gaze/head_id": "123b2"
 
 ## icl/gaze/trial_configuration_id
 
