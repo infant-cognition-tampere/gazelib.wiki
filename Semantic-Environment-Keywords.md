@@ -15,7 +15,7 @@ Example:
       }
     }
 
-## gazelib/gaze/head_identity
+## gazelib/gaze/head_id
 
 An identifier string of a living being. In a lab setting, usually equal to participant number.
 
@@ -23,6 +23,6 @@ Example:
 
     "gazelib/gaze/head_identity": "123b2"
 
-## icl/gaze/trial_configuration_identity
+## icl/gaze/trial_configuration_id
 
 An identifier for trial setup. For example 'SRT1'.
