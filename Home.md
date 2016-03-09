@@ -1,7 +1,7 @@
 This wiki is targeted for developers and design. For API docs, see [gazelib.readthedocs.org](http://gazelib.readthedocs.org/en/latest/).
 
-Development routines:
-* foo
+Development workflows:
+* [workflows](Development-Workflows)
 
 Container specifications:
 * [gazelib/common/v1](gazelib-common-v1)
