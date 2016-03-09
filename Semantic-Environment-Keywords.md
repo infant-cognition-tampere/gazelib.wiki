@@ -2,7 +2,7 @@ Ordered alphabetically
 
 ## gazelib/gaze/eyetracker_manufacturer
 
-A string of the name of the company that manufactured the eyetracker device. For example "Tobii" or "EyeTech".
+A string of the name of the company that manufactured the eyetracker device. The valid values include "Tobii", "EyeTech", "The Eye Tribe".
 
 ## gazelib/gaze/head_id
 
