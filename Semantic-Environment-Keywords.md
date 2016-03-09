@@ -17,7 +17,7 @@ Example:
 
 ## gazelib/gaze/head_identity
 
-An identifier string of the subject. In a lab setting, usually equal participant number.
+An identifier string of a living being. In a lab setting, usually equal to participant number.
 
 Example:
 
