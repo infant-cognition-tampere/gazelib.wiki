@@ -35,6 +35,10 @@ Example:
     "gazelib/general/source_files": ['measurements_123.csv', 'configuration_123.json']
 
 
+## icl/gaze/tracker_successfully_calibrated
+
+Boolean value. True = tracker was successfully calibrated, False = last good calibration was used.
+
 ## icl/gaze/trial_configuration_id
 
 An identifier for trial setup. For example "SRT1".
