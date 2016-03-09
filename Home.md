@@ -1,6 +1,7 @@
-This wiki is targeted for developers and design.
+This wiki is targeted for developers and design. For API docs, see [gazelib.readthedocs.org](http://gazelib.readthedocs.org/en/latest/).
 
-For API docs, look under docs/.
+Development routines:
+* foo
 
 Container specifications:
 * [gazelib/common/v1](gazelib-common-v1)
