@@ -1,4 +1,12 @@
 
+## icl/experiment/...
+
+Tags for the events that are designed by the experiment designer before the experiment.
+
+## icl/experiment/reaction/...
+
+Tags for saccadic reaction time experiment.
+
 ## icl/experiment/reaction/period/wait
 
 An inter-trial interval. During this period, no stimuli except the background is shown.
