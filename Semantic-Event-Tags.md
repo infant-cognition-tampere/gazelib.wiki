@@ -1,4 +1,3 @@
-## icl
 
 ## icl/experiment/reaction/period/wait
 
@@ -15,7 +14,8 @@ During this period, the gaze is expected to remain on a single location. This pe
 ## icl/experiment/reaction/period/target
 
 During this period, a new stimulus is presented in a new location. A saccade to this location is expected. Sometime the stimulus of pretarget is moved to target location, and sometimes it stays and a second stimulus is presented as the target.
-### icl/trial
+
+## icl/trial
 
 A short-duration stimulus-reaction experiment that is often varied and repeated multiple times. Can be enhanced with `icl/trial/sequence_number` if a special sequence numbering is used.
 
@@ -29,7 +29,7 @@ Example event:
       }
     }
 
-### icl/stimulus
+## icl/stimulus
 
 A stimulus is presented during this event. The other tags often include a type of the stimulus. 
 
