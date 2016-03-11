@@ -11,7 +11,7 @@ Tags for saccadic reaction time experiment.
 
 An inter-trial interval. During this period, no stimuli except the background is shown.
 
-#### icl/experiment/reaction/period/attention_grabber
+#### icl/experiment/reaction/period/attention-grabber
 
 During this period, the gaze is expected to fixate on a single location (e.g. at the center of display).
 
