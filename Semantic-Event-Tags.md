@@ -3,23 +3,23 @@
 
 Tags for the events that are designed by the experiment designer before the experiment.
 
-## icl/experiment/reaction/...
+### icl/experiment/reaction/...
 
 Tags for saccadic reaction time experiment.
 
-## icl/experiment/reaction/period/wait
+### icl/experiment/reaction/period/wait
 
 An inter-trial interval. During this period, no stimuli except the background is shown.
 
-## icl/experiment/reaction/period/attention_grabber
+### icl/experiment/reaction/period/attention_grabber
 
 During this period, the gaze is expected to fixate on a single location (e.g. at the center of display).
 
-## icl/experiment/reaction/period/pretarget
+### icl/experiment/reaction/period/pretarget
 
 During this period, the gaze is expected to remain on a single location. This period precedes the target period.
 
-## icl/experiment/reaction/period/target
+### icl/experiment/reaction/period/target
 
 During this period, a new stimulus is presented in a new location. A saccade to this location is expected. Sometime the stimulus of pretarget is moved to target location, and sometimes it stays and a second stimulus is presented as the target.
 
