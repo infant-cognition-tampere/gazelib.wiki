@@ -37,17 +37,25 @@ Example event:
       }
     }
 
-## icl/stimulus
+## icl/stimulus/...
 
-A stimulus is presented during this event. The other tags often include a type of the stimulus. 
+### icl/stimulus
+
+A stimulus is presented during this event. The other tags often include a type of the stimulus. Can be enhanced with an extra 'icl/stimulus/filename'
 
 Example event:
 
     {
       "tags": ["icl/stimulus", "icl/stimulus/image/face/happy"],
-      "range": [12.993, 15.001]
+      "range": [12.993, 15.001],
+      "extra": {
+          "icl/stimulus/filename": "happyface.png"
+      }
     }
 
-### icl/stimulus/image/face/happy
+### icl/stimulus/image/...
+
+#### icl/stimulus/image/face/happy
 
 An image stimulus of a happy face.
+
