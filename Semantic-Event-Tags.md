@@ -41,7 +41,7 @@ Example event:
 
 ### icl/stimulus
 
-A stimulus is presented during this event. The other tags often include a type of the stimulus. Can be enhanced with an extra 'icl/stimulus/filename'
+A stimulus is presented during this event. The other tags often include a type of the stimulus. Can be enhanced with an extra `icl/stimulus/filename` and `icl/stimulus/image/rectangle`.
 
 Example event:
 
@@ -49,7 +49,8 @@ Example event:
       "tags": ["icl/stimulus", "icl/stimulus/image/face/happy"],
       "range": [12.993, 15.001],
       "extra": {
-          "icl/stimulus/filename": "happyface.png"
+          "icl/stimulus/filename": "happyface.png",
+          "icl/stimulus/image/rectangle": [0.4, 0.4, 0.6, 0.6],
       }
     }
 
