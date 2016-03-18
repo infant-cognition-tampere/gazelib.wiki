@@ -1,6 +1,6 @@
 Here we have a collection of gazelib development conventions and workflows. If the convention changes, please update to avoid conflicts.
 
-## Use Git
+## Use `git`
 
 To develop, clone the repository from GitHub:
 
@@ -25,37 +25,18 @@ Ignore some files by editing `.gitignore`:
     $ nano .gitignore
 
 
-## Virtualenv
+## Use `pyenv`
 
-Manage python versions and requirements by using virtualenv:
-
-    $ cd gazelib
-    $ virtualenv -p python3.5 venv
-    $ source venv/bin/activate
-    ...
-    $ deactivate
+Manage multiple Python versions by using [pyenv](https://github.com/yyuu/pyenv). The setup might take some time but it is totally worth it. After the setup you can have multiple Python versions installed e.g. `python2`, `python3.3`, and `python3.5.0`. You can set the version of the default `python` interpreter with `$ pyenv global 2.7.6` and install new versions with `$ pyenv install 3.5.0`.
 
 
-## Testing
+## Test with `tox`
 
-Follow `instructions to install [pyenv](http://sqa.stackexchange.com/a/15257/14918) and then either run quick tests:
+To ensure that the code runs on multiple Python versions, we use [tox](https://tox.readthedocs.org/en/latest/). With `pyenv` it makes testing so easy (after correct setup). Just run:
 
-    $ python3.5 setup.py test
-
-or run comprehensive tests for multiple Python versions listed in `tox.ini`:
-
-    $ pyenv local 2.7.10 3.1.5 3.2.6 3.3.6 3.4.3 3.5.0
-    $ eval "$(pyenv init -)"
-    $ pyenv rehash
     $ tox
 
-Install new pyenv environments for example by:
-
-    $ pyenv install 3.5.0
-
-Validate README.rst at [rst.ninjs.org/](http://rst.ninjs.org/).
-
-Tox + Travis CI + [Coveralls](https://coveralls.io/github/infant-cognition-tampere/gazelib):
+For Tox + Travis CI + [Coveralls](https://coveralls.io/github/infant-cognition-tampere/gazelib) integration, see:
 
 - https://www.rfk.id.au/blog/entry/testing-better-coverage-tox/
 - http://coverage.readthedocs.org/en/latest/
@@ -65,6 +46,10 @@ Tox + Travis CI + [Coveralls](https://coveralls.io/github/infant-cognition-tampe
 - http://agiliq.com/blog/2014/05/continuous-integration-with-travis-and-coverallsio/
 - https://github.com/openwebinars-django/testango
 
+
+## Validate reStructuredText `.rst`
+
+Validate README.rst at [rst.ninjs.org/](http://rst.ninjs.org/).
 
 
 ## Publishing to PyPI
@@ -99,10 +84,7 @@ See also [a successful Git branching model](http://nvie.com/posts/a-successful-g
 Compile documentation
 ---------------------
 
-Run `$ make -C docs html`
+ReadTheDocs.org builds the documentation automatically after push to GitHub. Manage ReadTheDocs build at [readthedocs.org/projects/gazelib](https://readthedocs.org/projects/gazelib/).
 
-This will execute `$ sphinx-apidoc -o docs gazelib` automatically.
+If you want to build docs by yourself, run `$ make -C docs html`. This will execute `$ sphinx-apidoc -o docs gazelib` automatically.
 
-ReadTheDocs.org builds the documentation automatically after push to GitHub.
-
-Manage ReadTheDocs build at [readthedocs.org/projects/gazelib](https://readthedocs.org/projects/gazelib/).
