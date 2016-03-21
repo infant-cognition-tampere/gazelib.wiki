@@ -16,7 +16,7 @@ This data structure stores numeric data streams, environment constants, and even
           }
         },
       },
-      "global_posix_time": 1452616692.123456,
+      "global_posix_time": 1452616692,
       "timelines": {
         "eyetracker": [0.002, 0.004, 0.006, ...],
         "eeg": [0.0001, 0.00015, 0.0002, ...],
@@ -79,6 +79,10 @@ Requirements for any function that modifies gazelib/common formatted data:
 ### schema
 
 A string that identifies the used format. It is recommended to use an [URL](https://www.ietf.org/rfc/rfc1738.txt) i.e. a web address for uniqueness and semantic web compliancy although any UTF-8 string is allowed.
+
+### global_posix_time
+
+An integer that tells the number of seconds from the Jan 1st 1970, 00:00. Must be an integer because a float could cause rounding errors if microseconds or even nanoseconds were used.
 
 ### streams
 
