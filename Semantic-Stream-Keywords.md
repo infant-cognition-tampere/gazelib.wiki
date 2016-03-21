@@ -31,3 +31,7 @@ Vertical [relative gaze position](Relative-Display-Coordinates) of left eye.
 ### right_eye_y_relative
 
 Vertical [relative gaze position](Relative-Display-Coordinates) of right eye.
+
+## gazelib/time/seconds
+
+A stream of times, represented as seconds.
