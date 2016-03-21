@@ -75,7 +75,7 @@ Follow [python packaging instructions](https://python-packaging-user-guide.readt
 1.  Create an unpacked sdist: `$ python setup.py sdist`
 2.  Create a universal wheel: `$ python setup.py bdist_wheel --universal`
     - If you see `invalid command 'bdist_wheel'`, run `$ pip install wheel` and try again.
-3.  Go to [PyPI and register the project by filling the package form](https://pypi.python.org/pypi?%3Aaction=submit_form>) by uploading `gazelib.egg-info/PKG_INFO` file.
+3.  If this is the **first** release, go to PyPI and [register the project by filling the package form](https://pypi.python.org/pypi?%3Aaction=submit_form>) by uploading `gazelib.egg-info/PKG_INFO` file. 
 4.  Upload the package with twine:
 
     1. Sign the dist: `$ gpg --detach-sign -a dist/gazelib-1.2.3.tar.gz` and `$ gpg --detach-sign -a dist/gazelib-1.2.3-py2.py3-none-any.whl`
