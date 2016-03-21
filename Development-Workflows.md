@@ -62,8 +62,8 @@ Validate README.rst at [rst.ninjs.org/](http://rst.ninjs.org/).
 6.  Create a signed tag: `$ git tag -a 1.2.3 -m "v1.2.3 stable"`
 7.  Push commits and tags: `$ git push && git push --tags`
 8.  Remove the obsolete release branch: `$ git branch -d release-1.2.3`
-9.  Switch back to develop to avoid committing to master: `$ git checkout develop`
-10.  Publish to PyPI. See *Publishing to PyPI*.
+9.  Publish to PyPI. See *Publishing to PyPI*.
+10.  Switch back to develop to avoid accidentally committing to master: `$ git checkout develop`  
 
 See also [a successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/).
 
@@ -74,6 +74,7 @@ Follow [python packaging instructions](https://python-packaging-user-guide.readt
 
 1.  Create an unpacked sdist: `$ python setup.py sdist`
 2.  Create a universal wheel: `$ python setup.py bdist_wheel --universal`
+    - If you see `invalid command 'bdist_wheel'`, run `$ pip install wheel` and try again.
 3.  Go to [PyPI and register the project by filling the package form](https://pypi.python.org/pypi?%3Aaction=submit_form>) by uploading `gazelib.egg-info/PKG_INFO` file.
 4.  Upload the package with twine:
 
