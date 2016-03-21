@@ -54,15 +54,16 @@ Validate README.rst at [rst.ninjs.org/](http://rst.ninjs.org/).
 
 ## Version release
 
-1.  Create a release branch from `develop`: `$ git checkout -b release_1.2.3`.
+1.  Create a release branch from `develop`: `$ git checkout -b release-1.2.3`.
 2.  Change version string in `gazelib/package.py`. This is automatically used in `setup.py` and `docs/conf.py`.
 3.  Run tox tests. See *Testing*.
 4.  Git commit: `$ git commit --all -m "v1.2.3 release"`
-5.  Merge to master: `$ git checkout master` and `$ git merge release_1.2.3`
+5.  Merge to master: `$ git checkout master` and `$ git merge --no-ff release-1.2.3`
 6.  Create a signed tag: `$ git tag -a 1.2.3 -m "v1.2.3 stable"`
 7.  Push commits and tags: `$ git push && git push --tags`
-8.  Switch back to develop to avoid committing to master: `$ git checkout develop`
-9.  Publish to PyPI. See *Publishing to PyPI*.
+8.  Remove the obsolete release branch: `$ git branch -d release-1.2.3`
+9.  Switch back to develop to avoid committing to master: `$ git checkout develop`
+10.  Publish to PyPI. See *Publishing to PyPI*.
 
 See also [a successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/).
 
@@ -91,4 +92,3 @@ Compile documentation
 ReadTheDocs.org builds the documentation automatically after push to GitHub. Manage ReadTheDocs build at [readthedocs.org/projects/gazelib](https://readthedocs.org/projects/gazelib/).
 
 If you want to build docs by yourself, run `$ make -C docs html`. This will execute `$ sphinx-apidoc -o docs gazelib` automatically.
-
