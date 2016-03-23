@@ -72,16 +72,17 @@ See also [a successful Git branching model](http://nvie.com/posts/a-successful-g
 
 Follow [python packaging instructions](https://python-packaging-user-guide.readthedocs.org/en/latest/distributing/):
 
-1.  Create an unpacked sdist: `$ python setup.py sdist`
-2.  Create a universal wheel: `$ python setup.py bdist_wheel --universal`
+1.  Clean your build to avoid obsolete files: `rm -rf build/ dist/`
+2.  Create an unpacked sdist: `$ python setup.py sdist`
+3.  Create a universal wheel: `$ python setup.py bdist_wheel --universal`
     - If you see `invalid command 'bdist_wheel'`, run `$ pip install wheel` and try again.
-3.  If this is the **first** release, go to PyPI and [register the project by filling the package form](https://pypi.python.org/pypi?%3Aaction=submit_form>) by uploading `gazelib.egg-info/PKG_INFO` file. 
-4.  Upload the package with twine:
+4.  If this is the **first** release, go to PyPI and [register the project by filling the package form](https://pypi.python.org/pypi?%3Aaction=submit_form>) by uploading `gazelib.egg-info/PKG_INFO` file. 
+5.  Upload the package with twine:
 
     1. Sign the dist: `$ gpg --detach-sign -a dist/gazelib-1.2.3.tar.gz` and `$ gpg --detach-sign -a dist/gazelib-1.2.3-py2.py3-none-any.whl`
     2. Upload: `twine upload dist/gazelib-1.2.3*` (will ask your PyPI password)
 
-5. Package published!
+6. Package published!
 
 Updating the package takes same steps except the 3rd.
 
