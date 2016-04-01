@@ -37,3 +37,7 @@ Vertical [relative gaze position](Relative-Display-Coordinates) of right eye.
 ### gazelib/time/seconds
 
 A stream of times, represented as seconds.
+
+### gazelib/time/microseconds
+
+A stream of times, represented as microseconds.
