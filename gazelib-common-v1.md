@@ -1,4 +1,4 @@
-This data structure stores numeric data streams, environment constants, and events. To ensure compatibility with tools, there is a list of field names to pick from, each with strictly defined semantics. It is designed to be an extendable format. It can for example be used as format where to data from all eye trackers can be normalised.
+This data structure stores numeric data streams, environment constants, and events. To ensure compatibility with tools, there is a list of field names to pick from, each with strictly defined semantics. It is designed to be an extendable format. It can for example be used as format where to data from all eye trackers can be normalised. Times are represented as microseconds.
 
 ## Example in JSON 
 
@@ -16,11 +16,11 @@ This data structure stores numeric data streams, environment constants, and even
           }
         },
       },
-      "global_posix_time": 1452616692,
+      "time_reference": 1452616692000000,
       "timelines": {
-        "eyetracker": [0.002, 0.004, 0.006, ...],
-        "eeg": [0.0001, 0.00015, 0.0002, ...],
-        "ecg": [0.01, 0.02, 0.03, ...]
+        "eyetracker": [2000, 4000, 6000, ...],
+        "eeg": [100, 150, 200, ...],
+        "ecg": [10000, 20000, 30000, ...]
       },
       "streams": {
         "gaze/left_eye_pupil_mm": {
@@ -51,14 +51,14 @@ This data structure stores numeric data streams, environment constants, and even
       "events": [
         {
           "tags": ["icl/trial"],
-          "range": [0.0, 11.0],  // in seconds relative to the global timestamp
+          "range": [0, 11000000],  // in microseconds relative to the global timestamp
           "extra": {
             "icl/trial-number": 1
           }
         },
         {
           "tags": ["icl/stimuli", "icl/face/happy"],
-          "range": [4.5450, 6.9034]
+          "range": [4545000, 6903400]
         }
       ]
     }
@@ -80,15 +80,25 @@ Requirements for any function that modifies gazelib/common formatted data:
 
 A string that identifies the used format. It is recommended to use an [URL](https://www.ietf.org/rfc/rfc1738.txt) i.e. a web address for uniqueness and semantic web compliancy although any UTF-8 string is allowed.
 
-### global_posix_time
+### time_reference
 
-An integer that tells the number of seconds from the Jan 1st 1970, 00:00. Must be an integer because a float could cause rounding errors if microseconds or even nanoseconds were used.
+An integer that tells the number of **microseconds** from the Jan 1st 1970, 00:00 i.e. the [UNIX epoch](https://en.wikipedia.org/wiki/Unix_time). Must be an integer because a float could cause rounding errors.
+
+Enables to connect the relative elapsed times to the universal timeframe.
+
+For easy time anonymization, it is recommended to represent all other times relative to this single global timestamp.
 
 ### streams
 
 Requirement stream value list must have equal size to the timeline. Otherwise slicing the data becomes complicated.
 
 Named "streams" over "series" because the ambiguous plural of the latter.
+
+#### confidence
+
+A list of unsigned decimal numbers inclusively between 0.0 and 1.0. Each number represents the reliability of the corresponding sample point. A sample point with confidence of 0.0 should not be trusted at all, where value 1.0 can be trusted perfectly.
+
+Having confidence values can be used to increase robustness. For many algorithms, such as weighted K-means clustering, the confidence can be directly used as a weight vector.
 
 ### events
 
@@ -107,18 +117,7 @@ Living time of the event, declared as a list [start_time, end_time].
 #### events:extra
 
 An optional dictionary of extra information about the event.
-### global_posix_timestamp
-
-A large decimal number. Seconds since [UNIX epoch](https://en.wikipedia.org/wiki/Unix_time). Enables to connect the relative elapsed times to the global timeframe.
-
-For easy time anonymization, it is recommended to represent all other times relative to this single global timestamp.
 
 ### timelines
 
-Sampling times. A collection of named lists of signed decimal numbers. Each number represents seconds from the global timestamp.
-
-### confidence
-
-A list of unsigned decimal numbers inclusively between 0.0 and 1.0. Each number represents the reliability of the corresponding sample point. A sample point with confidence of 0.0 should not be trusted at all, where value 1.0 can be trusted perfectly.
-
-Having confidence values can be used to increase robustness. For many algorithms, such as weighted K-means clustering, the confidence can be directly used as a weight vector.
+Sampling times. A collection of named lists of signed integers. Each number represents **microseconds** from the `time_reference`.
