@@ -42,6 +42,11 @@ This data structure stores numeric data streams, environment constants, and even
           "values": [0.504, 0.4456, 0.53, ...],
           ...
         },
+        "gazelib/gaze/vergence": {
+          "timeline": "eyetracker",
+          "values": [0.02, 0.325, 0.345, ...],
+          "derived": "gazelib.features.vergence"
+        },
         "ecg/voltage": {
           "timeline": "ecg",
           "values": [],
@@ -94,7 +99,11 @@ Requirement stream value list must have equal size to the timeline. Otherwise sl
 
 Named "streams" over "series" because the ambiguous plural of the latter.
 
-#### confidence
+#### streams:derived
+
+Optional name of the feature function that was used to derive this stream from other streams. Regardless of the value, this denotes that the event is derived and not measured directly.
+
+#### streams:confidence
 
 A list of unsigned decimal numbers inclusively between 0.0 and 1.0. Each number represents the reliability of the corresponding sample point. A sample point with confidence of 0.0 should not be trusted at all, where value 1.0 can be trusted perfectly.
 
@@ -113,6 +122,10 @@ The types of the event, as list of strings.
 #### events:range
 
 Living time of the event, declared as a list [start_time, end_time].
+
+#### events:derived
+
+Optional name of the feature function that was used to derive this event from the raw data. Regardless of the value, this denotes that the event is derived and not measured directly.
 
 #### events:extra
 
