@@ -5,7 +5,7 @@ Welcome to Gazelib wiki. Here you can find tutorials, API docs, format specifica
 * [Getting started](Getting-Started)
 * [Format conversion](Format-Conversion-Tutorial)
 * [Visualization](Visualization-Tutorial)
-* [Creating CommonV1 data from scratch](CommonV1-from-Scratch)
+* [Creating CommonV1 from scratch](CommonV1-from-Scratch)
 
 ## API documentation
 
