@@ -1,8 +1,13 @@
-This wiki is targeted for developers and design. For API docs, see [gazelib.readthedocs.org](http://gazelib.readthedocs.org/en/latest/).
+## Tutorials
 
-Development workflows:
-* [workflows](Development-Workflows)
+* [Format conversion](Format-Conversion-Tutorial)
+* [Visualization](Visualization-Tutorial)
 
+## API documentation
+
+For API docs, see [gazelib.readthedocs.org](http://gazelib.readthedocs.org/en/latest/).
+
+## Specification
 Container specifications:
 * [gazelib/common/v1](gazelib-common-v1)
 
@@ -14,3 +19,8 @@ List of semantic keywords for:
 
 Concepts:
 * [relative display coordinates](Relative-Display-Coordinates)
+
+## For developers
+
+Development workflows:
+* [workflows](Development-Workflows)
