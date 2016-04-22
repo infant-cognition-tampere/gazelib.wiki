@@ -133,4 +133,4 @@ An optional dictionary of extra information about the event.
 
 ### timelines
 
-Sampling times. A collection of named lists of signed integers. Each number represents **microseconds** from the `time_reference`.
+Sampling times. A dict of lists of signed integers. Each number represents **microseconds** from the `time_reference`. A timeline cannot be an empty list.
