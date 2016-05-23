@@ -25,6 +25,12 @@ Ignore some files by editing `.gitignore`:
     $ nano .gitignore
 
 
+## Use `conda`
+
+Create new conda environment
+
+    $ conda create --name gazelib27 numpy scipy nose-cov
+
 ## Use `pyenv`
 
 Manage multiple Python versions by using [pyenv](https://github.com/yyuu/pyenv). The setup might take some time but it is totally worth it. After the setup you can have multiple Python versions installed e.g. `python2`, `python3.3`, and `python3.5.0`. You can set the version of the default `python` interpreter with `$ pyenv global 2.7.6` and install new versions with `$ pyenv install 3.5.0`.
