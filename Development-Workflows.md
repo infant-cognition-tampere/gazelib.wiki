@@ -99,12 +99,17 @@ Compile documentation
 
 ReadTheDocs.org builds the documentation automatically after push to GitHub. Manage ReadTheDocs build at [readthedocs.org/projects/gazelib](https://readthedocs.org/projects/gazelib/).
 
-If you want to build docs by yourself, run `$ make -C docs html`. This will execute `$ sphinx-apidoc -o docs gazelib` automatically. What, no it does not!
+ReadTheDocs requires documents to be compatible with Sphinx. With the following you should be able to install it and setup all stuff needed.
 
-    $ pip install sphinx sphinx-autobuild
+    $ pip install sphinx
     $ mkdir docs
     $ cd docs
     $ sphinx-quickstart
     $ sphinx-apidoc -o docs gazelib
-    $ nano source/index.rst
+    $ nano index.rst
+    $ pip freeze > requirements.txt
     $ make html
+
+At ReadTheDocs, go to Advanced Settings and turn on virtualenv. Requirements file is available at `docs/requirements.txt`.
+
+The command `sphinx-quickstart` asked your name. If your name contains non-ASCII letters e.g. `Akseli Palén`, edit `docs/conf.py` and turn all instances to unicode strings: `'Akseli Palén'` to `u'Akseli Palén'`. There is instances even near the end of the long file.
