@@ -99,4 +99,6 @@ Compile documentation
 
 ReadTheDocs.org builds the documentation automatically after push to GitHub. Manage ReadTheDocs build at [readthedocs.org/projects/gazelib](https://readthedocs.org/projects/gazelib/).
 
-If you want to build docs by yourself, run `$ make -C docs html`. This will execute `$ sphinx-apidoc -o docs gazelib` automatically.
+If you want to build docs by yourself, run `$ make -C docs html`. This will execute `$ sphinx-apidoc -o docs gazelib` automatically. What, no it does not!
+
+sphinx-apidoc -o docs gazelib
