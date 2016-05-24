@@ -106,4 +106,5 @@ If you want to build docs by yourself, run `$ make -C docs html`. This will exec
     $ cd docs
     $ sphinx-quickstart
     $ sphinx-apidoc -o docs gazelib
+    $ nano source/index.rst
     $ make html
