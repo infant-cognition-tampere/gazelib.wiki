@@ -102,6 +102,8 @@ ReadTheDocs.org builds the documentation automatically after push to GitHub. Man
 If you want to build docs by yourself, run `$ make -C docs html`. This will execute `$ sphinx-apidoc -o docs gazelib` automatically. What, no it does not!
 
     $ pip install sphinx sphinx-autobuild
+    $ mkdir docs
+    $ cd docs
+    $ sphinx-quickstart
     $ sphinx-apidoc -o docs gazelib
-    $ cd docs
     $ make html
