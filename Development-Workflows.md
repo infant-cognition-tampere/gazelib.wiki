@@ -61,15 +61,16 @@ Validate README.rst at [rst.ninjs.org/](http://rst.ninjs.org/).
 ## Version release
 
 1.  Create a release branch from `develop`: `$ git checkout -b release-1.2.3`.
-2.  Change version string in `gazelib/package.py`. This is automatically used in `setup.py` and `docs/conf.py`.
-3.  Run tox tests. See *Testing*.
-4.  Git commit: `$ git commit --all -m "v1.2.3 release"`
-5.  Merge to master: `$ git checkout master` and `$ git merge --no-ff release-1.2.3`
-6.  Create a signed tag: `$ git tag -a 1.2.3 -m "v1.2.3 stable"`
-7.  Push commits and tags: `$ git push && git push --tags`
-8.  Remove the obsolete release branch: `$ git branch -d release-1.2.3`
-9.  Publish to PyPI. See *Publishing to PyPI*.
-10.  Switch back to develop to avoid accidentally committing to master: `$ git checkout develop`  
+1.  Change version string in `gazelib/package.py`. This is automatically used in `setup.py`.
+1.  Change version string in `docs/source/conf.py`.
+1.  Run tox tests. See *Testing*.
+1.  Git commit: `$ git commit --all -m "v1.2.3 release"`
+1.  Merge to master: `$ git checkout master` and `$ git merge --no-ff release-1.2.3`
+1.  Create a signed tag: `$ git tag -a 1.2.3 -m "v1.2.3 stable"`
+1.  Push commits and tags: `$ git push && git push --tags`
+1.  Remove the obsolete release branch: `$ git branch -d release-1.2.3`
+1.  Publish to PyPI. See *Publishing to PyPI*.
+1.  Switch back to develop to avoid accidentally committing to master: `$ git checkout develop`  
 
 See also [a successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/).
 
