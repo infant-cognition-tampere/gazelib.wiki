@@ -77,11 +77,11 @@ Validate README.rst at [rst.ninjs.org/](http://rst.ninjs.org/).
 1.  Run tests. See *Testing*.
 1.  Git commit: `$ git commit --all -m "v1.2.3 release"`
 1.  Merge to master: `$ git checkout master` and `$ git merge --no-ff release-1.2.3 -m 'Merge release'`
-1.  Create a signed tag: `$ git tag -a 1.2.3 -m "v1.2.3 stable"`
+1.  Create a signed tag: `$ git tag -a 1.2.3 -m "v1.2.3"`
 1.  Push commits and tags: `$ git push && git push --tags`
 1.  Publish to PyPI. See *Publishing to PyPI*.
 1.  Switch back to develop to avoid accidentally committing to master: `$ git checkout develop`
-1.  Merge to develop: `$ git merge --no-ff release-1.2.3`
+1.  Merge to develop: `$ git merge --no-ff release-1.2.3 -m 'Merge release'`
 1.  Remove the obsolete release branch: `$ git branch -d release-1.2.3`
 
 See also [a successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/).
