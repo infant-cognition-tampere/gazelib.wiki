@@ -31,11 +31,17 @@ Create new conda environment
 
     $ conda create --name gazelib27 numpy scipy nose-cov
 
+## Testing with `nose`
+
+See `Makefile` for available unit testing options.
+
+<!---
 ## Use `pyenv`
 
 Manage multiple Python versions by using [pyenv](https://github.com/yyuu/pyenv). The setup might take some time but it is totally worth it. After the setup you can have multiple Python versions installed e.g. `python2`, `python3.3`, and `python3.5.0`. You can set the version of the default `python` interpreter with `$ pyenv global 2.7.6` and install new versions with `$ pyenv install 3.5.0`.
+--->
 
-
+<!---
 ## Test with `tox`
 
 To ensure that the code runs on multiple Python versions, we use [tox](https://tox.readthedocs.org/en/latest/). With `pyenv` it makes testing so easy (after correct setup). Just run:
@@ -51,7 +57,7 @@ For Tox + Travis CI + [Coveralls](https://coveralls.io/github/infant-cognition-t
 - http://jsatt.com/blog/using-tox-with-travis-ci-to-test-django-apps/
 - http://agiliq.com/blog/2014/05/continuous-integration-with-travis-and-coverallsio/
 - https://github.com/openwebinars-django/testango
-
+--->
 
 ## Validate reStructuredText `.rst`
 
