@@ -33,7 +33,12 @@ Create new conda environment
 
 ## Testing with `nose`
 
-See `Makefile` for available unit testing options.
+We test for both python 2 and python 3. Run:
+
+    $ make testpy2
+    $ make testpy3
+
+The commands create a `conda` environment, install everything and run tests. The See `Makefile` for all available unit testing options, including faster but not so complete options.
 
 <!---
 ## Use `pyenv`
