@@ -29,7 +29,16 @@ Ignore some files by editing `.gitignore`:
 
 Create new conda environment
 
-    $ conda create --name gazelib27 numpy scipy nose-cov
+    $ conda create --name gazepy27 numpy scipy nose-cov
+
+Activate environment
+
+    $ source activate gazepy27
+    (do testing, compile docs, etc)
+
+Deactivate environment
+
+    $ source deactivate
 
 ## Testing with `nose`
 
