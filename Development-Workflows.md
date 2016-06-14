@@ -27,9 +27,11 @@ Ignore some files by editing `.gitignore`:
 
 ## Use `conda`
 
+Why? First, for compability testing i.e. to ensure that gazelib requires only the packages that are installed in the environment. Second, to conveniently prevent global installation of gazelib's requirements.
+
 Create new conda environment
 
-    $ conda create --name gazepy27 numpy scipy nose-cov
+    $ conda create --name gazepy27 python=2 numpy scipy nose-cov
 
 Activate environment
 
