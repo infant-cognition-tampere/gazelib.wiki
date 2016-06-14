@@ -121,7 +121,7 @@ Updating the package takes same steps except the registration and uploading `PKG
 Compile documentation
 ---------------------
 
-ReadTheDocs.org builds the documentation automatically after push to GitHub. Manage ReadTheDocs build at [readthedocs.org/projects/gazelib](https://readthedocs.org/projects/gazelib/).
+ReadTheDocs.org builds the documentation automatically after push to GitHub. Manage ReadTheDocs build at [readthedocs.org/projects/gazelib](https://readthedocs.org/projects/gazelib/). However, automatic API documentation that we are using is not run automatically and therefore we have to update the documentation by hand. See *update documentation* below.
 
 ReadTheDocs requires documents to be compatible with Sphinx. With the following you should be able to install it and setup all stuff needed.
 
@@ -129,10 +129,16 @@ ReadTheDocs requires documents to be compatible with Sphinx. With the following 
     $ mkdir docs
     $ cd docs
     $ sphinx-quickstart
-    $ sphinx-apidoc -o docs gazelib
+    $ cd ..
+    $ sphinx-apidoc -o docs/source gazelib
+    $ cd docs
     $ nano index.rst
     $ pip freeze > requirements.txt
     $ make html
+
+Update documentation:
+
+    $ sphinx-apidoc --force -o docs/source gazelib
 
 At ReadTheDocs, go to Advanced Settings and turn on virtualenv. Requirements file is available at `docs/requirements.txt`.
 
