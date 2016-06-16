@@ -6,6 +6,7 @@ Welcome to Gazelib wiki. Here you can find tutorials, API docs, format specifica
 * [Format conversion](Format-Conversion-Tutorial)
 * [Visualization](Visualization-Tutorial)
 * [Creating CommonV1 from scratch](CommonV1-from-Scratch)
+* [Calculating saccadic reaction times](SRT-Tutorial)
 
 ## API documentation
 
